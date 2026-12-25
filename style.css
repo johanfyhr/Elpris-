@@ -1,3 +1,4 @@
+html{font-size:125%}
 :root{color-scheme:light dark;--bg:#eef3f5;--fg:#10283a;--mute:#526b7a;--low:#16876b;--mid:#d69a00;--high:#c8434f;--line:#c5d3da}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1f2d;--fg:#e8f1f4;--mute:#96afbd;--low:#3cc7a0;--mid:#f1bd3b;--high:#f2727c;--line:#2b4556}}
 *{box-sizing:border-box}

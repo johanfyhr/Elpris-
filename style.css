@@ -2,7 +2,7 @@ html{font-size:125%}
 :root{color-scheme:light dark;--bg:#eef3f5;--fg:#10283a;--mute:#526b7a;--low:#16876b;--mid:#d69a00;--high:#c8434f;--line:#c5d3da}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1f2d;--fg:#e8f1f4;--mute:#96afbd;--low:#3cc7a0;--mid:#f1bd3b;--high:#f2727c;--line:#2b4556}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:.8rem/1.5 system-ui,sans-serif}
 header,main{max-width:760px;margin:auto;padding:16px}
 header{padding-top:calc(16px + env(safe-area-inset-top))}
 h1{font-size:1rem;margin:0 0 12px}
@@ -21,3 +21,4 @@ label{display:flex;justify-content:space-between;align-items:center;gap:12px;mar
 label.check{justify-content:flex-start}
 input:not([type]),input[inputmode]{width:7em;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;text-align:right}
 a{color:inherit}
+@media (display-mode:standalone){html{font-size:150%}}
